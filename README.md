@@ -15,14 +15,14 @@ These derivatives are then assembled into terms referred to in these scripts as 
 for partition functions in ergodic theory to some), and in Jenkinson and Pollicot's paper as the "dn" and "DeltaN" functions
 of a complex variable s.  (Although we only need to consider real values of s.)
 
-The basic point is that the root s* of the DeltaN functions,
+The basic point is that the root s of the DeltaN function,
 defined in terms of the derivatives on periodic cycles up through length N,
 is the Nth approximation in a sequence that is guaranteed to converge rapidly with good error bounds to the 
 Hausdorff dimension of the limit set.
 
 To apply this to an example of c without going into the inner workings you only need to 
-use two of the functions **buildZetaFunc.m** and **findDeltaRoot.m**.  To try, e.g. with c=-1.5+(2/3)i, enter as follows:
-octave:1>[cycs,perms,nthderivs,Zns]=buildZetaFunc(-1.5+2*i/3,6);
+use two of the functions **buildZetaFunc.m** and **findDeltaRoot.m**.  To try, e.g. with c=-1.5+(2/3)i, enter as follows:  
+octave:1>[cycs,perms,nthderivs,Zns]=buildZetaFunc(-1.5+2*i/3,6);  
 octave:2>findDeltaRoot(Zns,[.85,1.15],5)
 
 See the README.txt for more information about the steps.  
